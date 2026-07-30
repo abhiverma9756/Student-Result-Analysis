@@ -222,9 +222,9 @@ If you found this project useful, please consider giving it a ⭐ on GitHub.
 
 B.Tech Computer Science Engineering
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/abhiverma9756
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: www.linkedin.com/in/abhishek-kumar-780872299
 
 ---
 
